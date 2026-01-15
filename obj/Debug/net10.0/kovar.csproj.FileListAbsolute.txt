@@ -1,0 +1,14 @@
+C:\Users\Anton\Desktop\kovar\bin\Debug\net10.0\kovar.exe
+C:\Users\Anton\Desktop\kovar\bin\Debug\net10.0\kovar.deps.json
+C:\Users\Anton\Desktop\kovar\bin\Debug\net10.0\kovar.runtimeconfig.json
+C:\Users\Anton\Desktop\kovar\bin\Debug\net10.0\kovar.dll
+C:\Users\Anton\Desktop\kovar\bin\Debug\net10.0\kovar.pdb
+C:\Users\Anton\Desktop\kovar\obj\Debug\net10.0\kovar.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anton\Desktop\kovar\obj\Debug\net10.0\kovar.AssemblyInfoInputs.cache
+C:\Users\Anton\Desktop\kovar\obj\Debug\net10.0\kovar.AssemblyInfo.cs
+C:\Users\Anton\Desktop\kovar\obj\Debug\net10.0\kovar.csproj.CoreCompileInputs.cache
+C:\Users\Anton\Desktop\kovar\obj\Debug\net10.0\kovar.dll
+C:\Users\Anton\Desktop\kovar\obj\Debug\net10.0\refint\kovar.dll
+C:\Users\Anton\Desktop\kovar\obj\Debug\net10.0\kovar.pdb
+C:\Users\Anton\Desktop\kovar\obj\Debug\net10.0\kovar.genruntimeconfig.cache
+C:\Users\Anton\Desktop\kovar\obj\Debug\net10.0\ref\kovar.dll
