@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("kovar")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+21074f5ff53150e1e0c919b16404ee6dd813f7f1")]
 [assembly: System.Reflection.AssemblyProductAttribute("kovar")]
 [assembly: System.Reflection.AssemblyTitleAttribute("kovar")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -58,5 +58,54 @@ Console.WriteLine(fruit); // Выведет название типа
 
 
 //exc5
+interface IComparer<in T>
+{
+    int Compare(T x, T y);
+}
 
+class AnimalComparer : IComparer<Animal>
+{
+    public int Compare(Animal x, Animal y) => x.Name.CompareTo(y.Name);
+}
 
+class Animal { public string Name { get; set; } }
+class Dog : Animal { }
+
+var comparer = new AnimalComparer();
+dogs.Sort(comparer); // Работает благодаря контравариантности
+
+//exc6
+
+Func<Vehicle, string> vehicleToString = v => $"Vehicle: {v.GetType().Name}";
+Func<Car, object> carToObject = vehicleToString; 
+
+Car car = new Car();
+object result = carToObject(car); // "Vehicle: Car"
+
+//exc7
+Task<Animal> GetAnimalAsync()
+{
+    return Task.Run<Dog>(() => new Dog());
+}
+
+async Task Test()
+{
+    Animal animal = await GetAnimalAsync();
+}
+
+//абстракция Task<T> позволяет такое преобразование благодаря тому, что Task<T> является оберткой, а не контейнером
+
+//exc8
+interface IReadOnlyContainer<out T>
+{
+    T GetItem();
+}
+
+interface IWriteOnlyContainer<in T>
+{
+    void AddItem(T item);
+}
+
+interface IContainer<T> : IReadOnlyContainer<T>, IWriteOnlyContainer<T>
+{
+}
